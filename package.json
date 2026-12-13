@@ -1,0 +1,8 @@
+{
+  "name": "music-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Your own music website: stream lakhs of free tracks from Audius, plus your own songs.",
+  "engines": { "node": ">=18" }
+}
