@@ -1,4 +1,4 @@
-# Tunebox
+# Musicana
 
 > Your own music website. Stream lakhs of free tracks from independent artists, and play your own songs too.
 
@@ -6,8 +6,11 @@
 
 ## Features
 
-- Trending tracks by genre (Lo-Fi, Electronic, Hip-Hop, Pop and more), for this week, this month or all time
-- Search over a million songs from [Audius](https://audius.co)
+- Now-playing stage: a spinning vinyl with the song's cover, and the whole app glows in that song's colour
+- Mood tiles (Lo-fi study, Workout, Rainy day…), a trending shelf, and the chart by genre and week, month or all time
+- Smart search over a million songs from [Audius](https://audius.co): ranked by match and popularity, junk like "y2mate.com" stripped from titles, a top result, and matching artists
+- Artist pages with their most played songs
+- Up next queue, recent searches, and a `/` shortcut to jump to search
 - Player bar: play, pause, next, previous, seek, volume, shuffle, repeat
 - Liked songs, saved in your browser
 - **Your songs**: drop in your own MP3s; they stay saved in your browser
@@ -51,7 +54,7 @@ music-web/
 cd music-web
 git init
 git add .
-git commit -m "Tunebox music website"
+git commit -m "Musicana music website"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/music-web.git
 git push -u origin main
@@ -66,7 +69,7 @@ git push -u origin main
 | --- | --- |
 | `AUDIUS_BEARER_TOKEN` | the Bearer Token from step 1 |
 | `AUDIUS_API_KEY` | the API Key from step 1 |
-| `APP_NAME` | your site's name, e.g. `Tunebox` |
+| `APP_NAME` | your site's name, e.g. `Musicana` |
 
 3. Click **Deploy**. When it finishes, open the link. The "Demo mode" banner should be gone and trending music should load.
 
@@ -83,8 +86,8 @@ Then open http://localhost:3000. Opening `index.html` directly only gives you de
 
 ## Make it yours
 
-- **Name:** change `APP_NAME` near the top of the `<script>` in `index.html`.
-- **Colours:** edit `--acc` (coral) and `--acc2` (lilac) in the first `<style>` block.
+- **Name:** change `APP_NAME` near the top of the `<script>` in `index.html` and the `<title>`.
+- **Colours:** edit the tokens in the first `<style>` block. `--tint` is set per song by the script.
 - **Genres:** edit the `GENRES` list in `index.html`.
 - **Your own songs for everyone:** copy MP3s into `songs/` and add them to `songs.json`:
 
